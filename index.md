@@ -11,4 +11,4 @@ title: Головна
 
 > «Найкращий спосіб передбачити майбутнє — створити його власноруч.»  
 > — *Алан Кей*
-`rgb(9, 105, 218)`
+<img width="640" height="640" alt="image" src="https://github.com/user-attachments/assets/ade260bf-fdab-4b0b-addc-2fa7aacdb5e5" />
